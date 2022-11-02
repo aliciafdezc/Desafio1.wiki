@@ -1,5 +1,3 @@
-# Additional Skeleton components
-
 ## Vertical Menu
 ![imagen](https://user-images.githubusercontent.com/113903151/199608387-55ea5397-fc17-496a-96bd-11d2410f73e7.png)
 
